@@ -220,7 +220,7 @@ bwki-webhook-svc              ClusterIP   10.101.39.4   <none>        443/TCP   
 
 完成安装后，用户可以编写Kubernetes的YAML文件来使用Bitfusion资源。在YAML文件中有以下几个与Bitfusion资源相关的参数:
 
-| 关键字                    | 值                                      |
+| 关键字                    | 值                                      | 描述 |
 | :------------------------ | :-------------------------------------- | :----------------------------------------------------------- |
 | auto-management/bitfusion | all / none / injection                  | [all] 自动配置Bitfusion client（Bitfusion client安装，Bitfusion token导入进容器），自动改写容器的运行命令，加入bitfusion run的前缀及相应参数<br/>[injection] 仅为该容器自动配置Bitfusion client，不改写容器的运行命令<br/>[none] Bitfusion device plugin对该容器不做任何动作 |
 | bitfusion.io/gpu-amount   | 正整数                                  | 从Bitfusion Server集群所请求的GPU卡的个数                    |
