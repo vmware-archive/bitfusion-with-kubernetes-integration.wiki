@@ -55,7 +55,7 @@ apiVersion: apps/v1
 
 ```
 
-### 2.1获取Bitfusion的token文件
+### 2.1 获取Bitfusion的token文件
 为了启用Bitfusion，用户必须生成一个用于授权的Bitfusion Token，并将相关的tar文件下载到安装机器上。
 按照以下步骤从vCenter获取Token:<br/>
 Step 1. 登录 vCenter<br/>
@@ -65,7 +65,6 @@ Step 2. 在插件部分点击Bitfusion<br/>
 Step 3. 选择Tokens 标签，然后选择要下载的适当的token<br/>
 ![](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/click-tokens-tag.png)
 
-
 Step 4. 点击 DOWNLOAD 按钮, 在此之前需要确保token是可用的<br/>
 ![](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/click-download-tag.png)
 
@@ -73,7 +72,7 @@ Step 4. 点击 DOWNLOAD 按钮, 在此之前需要确保token是可用的<br/>
 更多详情，请参阅:
 <https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-361A9C59-BB22-4BF0-9B05-8E80DE70BE5B.html>
 
-### 2.2使用Bitfusion Baremetal token创建Kubernetes secret
+### 2.2 使用Bitfusion Baremetal token创建Kubernetes secret
 将Bitfusion Baremetal Token文件上传到安装机器。使用以下命令解压缩文件:
 
 ```shell
@@ -104,7 +103,7 @@ $ kubectl create secret generic bitfusion-secret --from-file=tokens -n kube-syst
 - 使用代码构建容器镜像，并用生成的镜像部署
 
 
-### 3.1部署方式1: 使用已经构建好的容器镜像部署 (推荐)
+### 3.1 部署方式1: 使用已经构建好的容器镜像部署 (推荐)
 使用以下命令克隆源代码:
 
 $ git clone https://github.com/vmware/bitfusion-with-kubernetes-integration.git
@@ -115,7 +114,7 @@ $ cd bitfusion-with-kubernetes-integration-main/bitfusion_device_plugin
 $ make deploy
 ```
 
-### 3.2部署方式2: 使用代码构建容器镜像，并用生成的镜像部署
+### 3.2 部署方式2: 使用代码构建容器镜像，并用生成的镜像部署
 用户可以选择从源代码构建容器镜像 ，而不是使用预先构建的容器镜像。在镜像构建完成后，它们也可以被推送到镜像仓库 (Docker Hub或本地的镜像仓库)。
 
 使用以下命令克隆源代码:
@@ -166,7 +165,7 @@ $ make push-image
 $ make deploy
 ```
 
-### 3.3部署的环境的验证
+### 3.3 部署的环境的验证
 通过"部署方式1"或"部署方式2"完成安装后，使用以下命令查看命名空间"bwki"中是否正确启动了所有组件:
 
 检查 device plugin 是否正在运行:
@@ -405,7 +404,7 @@ total images/sec: 199.65
 ......
 ```
 
-### 4.3auto-management/bitfusion的设置
+### 4.3 auto-management/bitfusion的设置
 
 当设置auto-management/bitfusion的值为all时, 经过webhook的处理之后，通过以下方式可以查看改写后的容器命令
 
@@ -467,7 +466,7 @@ spec:
 发现容器的command中的命令被自动做了相应的改写。
 
 ## 5. 配额的设置和使用(可选)
-### 5.1设置配额
+### 5.1 设置配额
 
 device plugin使用的资源bitfusion.io/gpu，使用以下命令来创建配额。requests.bitfusion.io/gpu: 100代表在指定的namespace下的作业，最多可以使用Bitfusion的一张GPU卡的100%的能力。
 
@@ -491,7 +490,7 @@ EOF
 
 分别通过指定bitfusion.io/gpu-memory参数和bitfusion.io/gpu-percent参数来创建任务。
 
-### 5.2指定bitfusion.io/gpu-memory参数创建pod：
+### 5.2 指定bitfusion.io/gpu-memory参数创建pod：
 
 使用以下命令创建pod
 
@@ -536,9 +535,9 @@ EOF
 $ kubectl describe quota -n tensorflow-benchmark bitfusion-quota 
 ```
 
-![img](diagrams/quota.png) 
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/quota.png?raw=true) 
 
-### 5.3指定bitfusion.io/gpu-percent参数创建pod
+### 5.3 指定bitfusion.io/gpu-percent参数创建pod
 
 使用以下命令创建pod
 
@@ -582,7 +581,7 @@ EOF
 $ kubectl describe quota -n tensorflow-benchmark bitfusion-quota 
 ```
 
-![img](diagrams/quota.png) 
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/quota.png?raw=true) 
 
 ## 6.Troubleshooting
 如果pod 没有成功运行，使用下面的命令检查日志中的详细信息
@@ -591,7 +590,7 @@ $ kubectl logs -n tensorflow-benchmark   bf-pkgs
 ```
 “tensorflow-benchmark”是pod的命名空间。“bf-pkgs”是pod的名称
 
-下面的日志显示了一些链接Bitfusion server的错误
+下面的日志显示了一些连接Bitfusion server的错误
 ![](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/trouble-one.png)
 
 
