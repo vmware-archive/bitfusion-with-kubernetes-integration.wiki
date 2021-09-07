@@ -30,7 +30,7 @@ Bitfusion虚拟化通过提供网络接入式的GPU资源共享池有效地解�
 - 用于在Kubernetes调用Bitfusion虚拟化GPU资源的device plugin
 - 用于验证的validation webhook
 - 用于处理的mutating webhook
-![img](diagrams/p1.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p1.png)
 
 
 准入控制器（admission controller）主要参与两个阶段，第一阶段运行突变准入控制器（mutating admission controllers），而第二阶段运行验证突变控制器（validating admission controllers）。在两个阶段中如果有任一一个控制器拒绝了请求，则整个请求就会被立即驳回并为用户反回错误信息。
@@ -70,13 +70,13 @@ Bitfusion 服务器将会在VMware vCenter中注册一个Bitfusion plug-in插件
 按照如下步骤从vCenter中获得token
 第一步： 登录vCenter
 第二步： 在Plugins中点击Bitfusion
-![img](diagrams/p2.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p2.png)
 
 第三步： 进入Tokens标签页面并选择下载合适的token
-![img](diagrams/p3.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p3.png)
 
 第四步： 点击DOWNLOAD按钮，确保此token已经被启用
-![img](diagrams/p4.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p4.png)
 
 如果token在列表中不可用，点击NEW TOKEN按钮来创建一个token。
 更多请参考：<https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-361A9C59-BB22-4BF0-9B05-8E80DE70BE5B.html>
@@ -441,7 +441,7 @@ $ apt-get install -y libgl1-mesa-dev
 ```
 $ kubectl create -f /home/workspace/training/workload.yaml
 ```
-![img](diagrams/p5.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p5.png)
 
 使用下面的命令可以查看训练模型的日志信息：
 ```
