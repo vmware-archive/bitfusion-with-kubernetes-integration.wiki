@@ -165,7 +165,7 @@ $ make deploy
 
 通过GPU加速，训练过程得到了很好的加速。下面是使用Tensorflow训练的代码脚本。
 
-Train.py:
+train.py:
 
 ```
 import os
