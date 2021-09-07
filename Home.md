@@ -1,3 +1,3 @@
 Welcome to the bitfusion-with-kubernetes-integration wiki! Find interested topic in following links:<br/>
 - 1.Bitfusion device plugin installation guide： [English](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/README.md) [中文](https://github.com/vmware/bitfusion-with-kubernetes-integration/wiki/Bitfusion-on-Kubernetes%E4%B8%AD%E6%96%87)
-- 2.Build the AI application with the Bitfusion on Kubernetes: [English][中文]
+- 2.Build the AI application with the Bitfusion on Kubernetes: [English](https://github.com/vmware/bitfusion-with-kubernetes-integration/wiki/Build-the-AI-application-with-the-Bitfusion-on-Kubernetes)[中文](https://github.com/vmware/bitfusion-with-kubernetes-integration/wiki/%E5%9C%A8Kubernets%E4%B8%8A%E4%BD%BF%E7%94%A8Bitfusion%E6%9E%84%E5%BB%BAAI%E5%BA%94%E7%94%A8)
