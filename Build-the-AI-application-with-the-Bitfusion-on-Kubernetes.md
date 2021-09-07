@@ -36,7 +36,7 @@ Bitfusion GPU resources is consumed via Kubernetes’ native approach. At the sa
 - A device plugin of Kubernetes for Bitfusion GPU resources. 
 - A validating webhook 
 - A mutating webhook
-![img](diagrams/p1.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p1.png)
 
 The admission control process proceeds in two phases. In the first phase, mutating admission controllers are run. In the second phase, validating admission controllers are run. 
 If any of the controllers in either phase reject the request, the entire request is rejected immediately and an error is returned to the end-user.
@@ -78,13 +78,13 @@ Follow these steps to get the token from the vCenter:
 Step 1. Login to vCenter
 Step 2. Click on Bitfusion in Plugins section
 
-![img](diagrams/p2.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p2.png)
 
 Step 3. Select the Tokens tab and then select the proper token to download
-![img](diagrams/p3.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p3.png)
 
 Step 4. Click DOWNLOAD button, make sure the token is Enabled.
-![img](diagrams/p4.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p4.png)
 
 If no tokens are available in the list, click on NEW TOKEN to create a Token.
 For more details, please refer to:
@@ -457,7 +457,7 @@ Use the kubectl command to submit the training job to Kubernetes cluster.
 $ kubectl create -f /home/workspace/training/workload.yaml
 ```
 
-![img](diagrams/p5.png)
+![img](https://github.com/vmware/bitfusion-with-kubernetes-integration/blob/main/bitfusion_device_plugin/diagrams/diagrams_in_md/p5.png)
 
 Then you can get the log of training by the command below:
 ```
